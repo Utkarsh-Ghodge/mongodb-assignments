@@ -1,6 +1,6 @@
 # Blinkit Customer Relationship Management (CRM) Analysis — MongoDB Atlas
 
-**Full assignment report:** [Assignment_2_Report.md](Assignment_2_Report.md) — includes the methodology, reconciliations, source/validation limitations and original screenshot appendix.
+**Full assignment report:** [Assignment_2_Report.pdf](Assignment_2_Report.pdf) (PDF) | [Assignment_2_Report.md](Assignment_2_Report.md) (GitHub version) — includes the methodology, reconciliations, source/validation limitations and original screenshot appendix.
 
 **Course:** Big Data & Database Management Systems (BDMA / DBMS Assignment 2)  
 **Company:** Blinkit  
